@@ -1,0 +1,29 @@
+.col-1,
+  .col-4,
+  .col-10,
+  .col-3,
+  .col-12,
+  .col-0.5,
+  .col-11 {
+    border: solid 5px;
+  }
+
+  .col-1 {
+    background-color: rgb(122, 119, 119)
+  }
+
+  .col-3 {
+    background-color: rgb(9, 248, 248)
+  }
+
+  .col-10 {
+    background-color: rgb(241, 180, 247)
+  }
+
+  .col-6 {
+    background-color: rgb(180, 247, 227)
+  }
+
+  .col-12 {
+    background-color: rgb(153, 179, 171)
+  }
